@@ -36,7 +36,6 @@ import {
     BellIcon,
     RepeatIcon,
     DownloadIcon,
-    FileTextIcon,
 } from 'lucide-react';
 import { mockScheduledTests, mockUsers } from '@/data/mockData';
 import { cn } from '@/lib/utils';

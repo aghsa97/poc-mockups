@@ -361,7 +361,7 @@ export function TestDetailPage() {
                                 onValueChange={setSelectedGroup}
                             >
                                 <SelectTrigger>
-                                    <SelectValue placeholder="Assign to group" />
+                                    <SelectValue>Assign to group</SelectValue>
                                 </SelectTrigger>
                                 <SelectContent>
                                     <SelectGroup>

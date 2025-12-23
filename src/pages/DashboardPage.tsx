@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { Link } from 'react-router-dom';
-import { format, subDays, addDays } from 'date-fns';
+import { format } from 'date-fns';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -109,10 +109,10 @@ export function DashboardPage() {
                                     >
                                         <div
                                             className={`w-10 h-10 rounded-lg flex items-center justify-center ${test.status === 'completed'
-                                                    ? test.result === 'positive'
-                                                        ? 'bg-destructive/10 text-destructive'
-                                                        : 'bg-green-500/10 text-green-500'
-                                                    : 'bg-primary/10 text-primary'
+                                                ? test.result === 'positive'
+                                                    ? 'bg-destructive/10 text-destructive'
+                                                    : 'bg-green-500/10 text-green-500'
+                                                : 'bg-primary/10 text-primary'
                                                 }`}
                                         >
                                             {test.status === 'completed' ? (
@@ -269,7 +269,7 @@ interface StatsCardProps {
     variant?: 'default' | 'warning' | 'success' | 'info';
 }
 
-function StatsCard({ title, value, subtitle, icon: Icon, trend, variant = 'default' }: StatsCardProps) {
+function StatsCard({ value, subtitle, icon: Icon, trend, variant = 'default' }: StatsCardProps) {
     const variantStyles = {
         default: 'from-primary/10 to-primary/5 text-primary',
         warning: 'from-amber-500/10 to-amber-500/5 text-amber-500',

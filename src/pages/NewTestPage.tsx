@@ -5,7 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Field, FieldGroup, FieldLabel } from '@/components/ui/field';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent } from '@/components/ui/card';
 import {
     Select,
     SelectContent,
@@ -28,7 +28,6 @@ import {
     BarChartIcon,
     MicroscopeIcon,
     MapPinIcon,
-    ImageIcon,
     FileTextIcon,
     ChevronLeftIcon,
     ChevronRightIcon,
@@ -293,7 +292,7 @@ export function NewTestPage() {
                                     <FieldLabel htmlFor="group">Group (Optional)</FieldLabel>
                                     <Select items={groupItems} value={groupId} onValueChange={setGroupId}>
                                         <SelectTrigger id="group">
-                                            <SelectValue placeholder="Select a group" />
+                                            <SelectValue>Select a group</SelectValue>
                                         </SelectTrigger>
                                         <SelectContent>
                                             <SelectGroup>
